@@ -21,7 +21,7 @@ I also enjoy collecting physical media and all kinds of little things with inter
 
 ## A CHAPTER THAT SHAPED MY DESIGN JOURNEY
 
-<sub><i>(Please don't judge, I don't have any good recent professional pictures of me,so this one from my Erasmus will have to do. :D )</i></sub>
+<sub><i>(Please don't judge, I don't have any good recent<br>professional pictures of me, so this one will have to do :D )</i></sub>
 
 <img src="IMG_3878.jpg" alt="Me now" width="300">
 
