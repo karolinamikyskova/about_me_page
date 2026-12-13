@@ -1,6 +1,6 @@
 # HI, I'M KAROLÍNA!
 
-![Me as a child](image/childhood.jpg)
+![Me as a child](IMG_4627.JPG)
 
 I've been making things for as long as I can remember.  
 I guess being creative was always part of the plan.
@@ -18,7 +18,7 @@ Unfortunately, there are only 24 hours in a day, and lately I've been a little t
 
 ## A CHAPTER THAT SHAPED MY DESIGN JOURNEY
 
-![Me now](image/me.jpg)
+![Me now](IMG_3878.jpg)
 
 In 2026, I spent one semester studying abroad in Barcelona through the Erasmus+ programme. It was one of the best experiences of my life and an important part of my creative journey.
 
