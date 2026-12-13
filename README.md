@@ -1,4 +1,5 @@
-# HI, I'M KAROLÍNA!
+# HI, I'M KAROLÍNA&nbsp;&nbsp;&nbsp;&#9749;
+a graphic designer interested in editorial design, photography and exploring illustration. I enjoy experimenting with different techniques and finding creative ways to bring ideas to life !
 
 ![Me as a child](IMG_4627.JPG)
 
@@ -7,17 +8,20 @@ I guess being creative was always part of the plan for me.
 
 ---
 
-I first got into drawing when I was little, and photography soon became another creative interest of mine. I later studied Photography and Media in high school, where I started exploring the field more seriously. Over time, I discovered that I really enjoy combining my own photography with graphic design. That led me to where I am now, studying Graphic and Media Design at VŠKK in Prague.
+I first got into drawing when I was little, and photography soon became another creative interest of mine. I later studied Photography and Media in high school, where I started exploring the field more seriously. Over time, I discovered that I really enjoy combining my own photography with graphic design and thats where it all began. Now I am studying Graphic and Media Design at VŠKK in Prague.
 
-I'm interested in editorial design, visual identities, photography and I recently started exploring illustration again. I love experimenting with different techniques, playing with typography and finding the balance between minimalism and maximalism.
+## MY DESIGN INTERESTS
+I'm interested in editorial design, poster design, packaging, typography experimentations, visual identities, photography and I recently started exploring illustration again. I love experimenting with different techniques, playing with typography and finding the balance between minimalism and maximalism.
 
 ## A LITTLE MORE ABOUT ME
 
-When I'm not designing, I'm usually reading a book, drinking coffee, playing video games, listening to music, travelling, going for walks, trying out a new recipe or I am just scrolling on social media. 
+Outside of my design work, I enjoy reading a book, drinking coffee, playing games, listening to music, travelling, going for walks, trying out new recipes or simply scrolling on social media.
+
+I also enjoy collecting physical media and all kinds of little things with interesting designs, packaging or stories behind them.
 
 ## A CHAPTER THAT SHAPED MY DESIGN JOURNEY
 
-<sub><i>(Please don't judge, I don't have any good recent professional pictures of me, so this one from my Erasmus will have to do. :D )</i></sub>
+<sub><i>(Please don't judge, I don't have any good recent professional pictures of me,so this one from my Erasmus will have to do. :D )</i></sub>
 
 <img src="IMG_3878.jpg" alt="Me now" width="300">
 
@@ -27,9 +31,9 @@ During my stay, I discovered how much I enjoy editorial design and became increa
 
 If I could, I’d go back in a heartbeat.
 
-## ANYWAY THANKS FOR READING!
+## ANYWAY THANKS FOR READING!&nbsp;&nbsp;&nbsp;&#9749;
 
 Feel free to explore my portfolio work next.
 If something catches your eye or you'd simply like to have a chat, don't hesitate to contact me! And let me help you create something new or refresh something old! :D
 
-[kaju.mikyskova@email.cz](mailto:kaju.mikyskova@email.cz)
+[kaju.mikyskova@email.cz](mailto:kaju.mikyskova@email.cz)&emsp;&emsp;ig: @kajuij&emsp;&emsp;+420 702 968 882
