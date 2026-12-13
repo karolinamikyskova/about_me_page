@@ -1,7 +1,7 @@
 # About Me
 # HI, I'M KAROLÍNA!
  
-![Me as a child](image/childhood.jpg)
+![Me as a child](image/IMG_4627.JPG)
  
 I've been making things for as long as I can remember. I guess being creative was always part of the plan.
  
