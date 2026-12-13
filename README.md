@@ -18,7 +18,7 @@ Unfortunately, there are only 24 hours in a day, and lately I've been a little t
 
 ## A CHAPTER THAT SHAPED MY DESIGN JOURNEY
 
-![Me now](IMG_3878.heic)
+![Me now](IMG_3878.jpg)
 
 In 2026, I spent one semester studying abroad in Barcelona through the Erasmus+ programme. It was one of the best experiences of my life and an important part of my creative journey.
 
