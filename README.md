@@ -52,5 +52,11 @@ Matter of Coffee is an experimental editorial cookbook exploring unconventional 
 
 An experimental type design and editorial project inspired by the geometric patterns found in Prague’s metro stations. Using the architectural patterns as a foundation and grid, I created a custom typeface featuring the alphabet and numerals. The project also includes an experimental magazine exploring the patterns, typography and visual language of the Prague metro through editorial layouts and graphic compositions.
 
+<video width="700" autoplay muted loop playsinline controls>
+  <source src="1207.mp4" type="video/mp4">
+</video>
+
+<img src="Screenshot 2026-12-20 at 19.39.44.png" alt="Experimental Type & Pattern" width="700">
+
 [kaju.mikyskova@email.cz](mailto:kaju.mikyskova@email.cz)&emsp;&emsp;ig: @kajuij&emsp;&emsp;+420 702 968 882
 
