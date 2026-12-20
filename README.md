@@ -36,4 +36,21 @@ If I could, I’d go back in a heartbeat.
 Feel free to explore my portfolio work next.
 If something catches your eye or you'd simply like to have a chat, don't hesitate to contact me! And let me help you create something new or refresh something old! :D
 
+
+## SOME OF MY WORK
+
+### Matter of Coffee – Editorial Cookbook
+
+Matter of Coffee is an experimental editorial cookbook exploring unconventional ways of cooking with coffee as a key ingredient. Published as a periodical, it combines experimental recipes, original illustrations and editorial design to explore coffee beyond its traditional role as a drink.
+
+<img src="1.png" alt="Matter of Coffee" width="700">
+<img src="2.png" alt="Matter of Coffee" width="700">
+<img src="3.png" alt="Matter of Coffee" width="700">
+<img src="4.png" alt="Matter of Coffee" width="700">
+
+### Experimental Type & Pattern – Editorial Design
+
+An experimental type design and editorial project inspired by the geometric patterns found in Prague’s metro stations. Using the architectural patterns as a foundation and grid, I created a custom typeface featuring the alphabet and numerals. The project also includes an experimental magazine exploring the patterns, typography and visual language of the Prague metro through editorial layouts and graphic compositions.
+
 [kaju.mikyskova@email.cz](mailto:kaju.mikyskova@email.cz)&emsp;&emsp;ig: @kajuij&emsp;&emsp;+420 702 968 882
+
