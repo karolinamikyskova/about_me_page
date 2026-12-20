@@ -33,20 +33,20 @@ If I could, I’d go back in a heartbeat.
 
 ## ANYWAY THANKS FOR READING!&nbsp;&nbsp;&nbsp;&#9749;
 
-Feel free to explore my portfolio work next.
-If something catches your eye or you'd simply like to have a chat, don't hesitate to contact me! And let me help you create something new or refresh something old! :D
-
+Feel free to explore some of my work below.<br>
+If something catches your eye or you'd simply like to have a chat, don't hesitate to contact me! And let me help you create something new or refresh something old! :D<br><br>
+[kaju.mikyskova@email.cz](mailto:kaju.mikyskova@email.cz)&emsp;&emsp;ig: @kajuij&emsp;&emsp; +420 702 968 882<br><br>
 
 ## SOME OF MY WORK
 
 ### Matter of Coffee – Editorial Cookbook
 
-Matter of Coffee is an experimental editorial cookbook exploring unconventional ways of cooking with coffee as a key ingredient. Published as a periodical, it combines experimental recipes, original illustrations and editorial design to explore coffee beyond its traditional role as a drink.
+Matter of Coffee is an experimental editorial cookbook exploring unconventional ways of cooking with coffee as a key ingredient.<br>Published as a periodical, it combines experimental recipes, original illustrations and editorial design to explore coffee beyond its traditional role as a drink.
 
 <img src="1.png" alt="Matter of Coffee" width="700">
 <img src="2.png" alt="Matter of Coffee" width="700">
 <img src="3.png" alt="Matter of Coffee" width="700">
-<img src="4.png" alt="Matter of Coffee" width="700">
+<img src="4.png" alt="Matter of Coffee" width="700"> <hr>
 
 ### Experimental Type & Pattern – Editorial Design
 
@@ -56,7 +56,16 @@ An experimental type design and editorial project inspired by the geometric patt
   <source src="1207.mp4" type="video/mp4">
 </video>
 
-<img src="Screenshot 2026-12-20 at 19.39.44.png" alt="Experimental Type & Pattern" width="700">
+<img src="Screenshot 2026-12-20 at 19.39.44.png" alt="Experimental Type & Pattern" width="700"> <hr>
 
-[kaju.mikyskova@email.cz](mailto:kaju.mikyskova@email.cz)&emsp;&emsp;ig: @kajuij&emsp;&emsp;+420 702 968 882
+### Tibidabo Amusement Park - Map Redesign
+
+Tibidabo is an amusement park located in Barcelona. This project focuses on redesigning its visitor map from scratch, including its layout, shape, pathways, rides, landmarks and a custom set of pictograms and vector illustrations. I developed a new colour palette and visual system to improve clarity, readability and accessibility.
+
+<img class="project-media" src="Screenshot 2026-12-20 at 20.18.17.png" alt="Experimental Type & Pattern">
+<img class="project-media" src="Screenshot 2026-12-20 at 21.49.05.png" alt="Project image"><hr>
+
+## YOU'VE REACHED THE END! :D
+
+[kaju.mikyskova@email.cz](mailto:kaju.mikyskova@email.cz)&emsp;&emsp;ig: @kajuij&emsp;&emsp; +420 702 968 882
 
